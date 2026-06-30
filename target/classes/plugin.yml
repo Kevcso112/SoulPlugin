@@ -1,0 +1,4 @@
+name: SoulPlugin
+version: 1.0
+main: me.palegarden.Main
+api-version: 1.21
